@@ -1,23 +1,20 @@
-@model Okisioli.HelloRazor.Core.PageModel
-
 @{
     Layout = null;
+    const string title = "My First Site";
 }
 
 <!DOCTYPE html>
-
-<html>
-    <head>
-        <title></title>
-    </head>
-    <body>
-        <div>
-            <h1>@Model.Title</h1>
-            <p>
-                Lorem ipsum dolor sit amet, consectetur adipisicing elit. Alias quidem tempore voluptatum?
-                Consectetur deserunt enim explicabo officia perspiciatis quaerat saepe temporibus.
-                Aperiam asperiores fugit in inventore ipsa odit quibusdam saepe!
-            </p>    
-        </div>
-    </body>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>@title</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <main>
+        <h1>@title</h1>
+        <p>Welcome to my site.</p>
+    </main>
+</body>
 </html>
